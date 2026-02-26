@@ -1,0 +1,10 @@
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\obj\Debug\FanstasyCharacterCreator2.csproj.AssemblyReference.cache
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\obj\Debug\FanstasyCharacterCreator2.FantasyCharacterCreator2.resources
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\obj\Debug\FanstasyCharacterCreator2.Properties.Resources.resources
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\obj\Debug\FanstasyCharacterCreator2.csproj.GenerateResource.cache
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\obj\Debug\FanstasyCharacterCreator2.csproj.CoreCompileInputs.cache
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\bin\Debug\FanstasyCharacterCreator2.exe.config
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\bin\Debug\FanstasyCharacterCreator2.exe
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\bin\Debug\FanstasyCharacterCreator2.pdb
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\obj\Debug\FanstasyCharacterCreator2.exe
+C:\Users\benja\OneDrive\Desktop\C# Class\FanstasyCharacterCreator2\FanstasyCharacterCreator2\obj\Debug\FanstasyCharacterCreator2.pdb
